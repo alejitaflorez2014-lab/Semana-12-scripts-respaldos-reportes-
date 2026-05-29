@@ -2,7 +2,7 @@
 
 ## Tema
 
-**Scripts para tareas repetitivas; automatización de respaldos y reportes.**
+**Scripts para tareas repetitivas: automatización de respaldos y reportes.**
 
 En esta actividad aprenderás a comprender y ejecutar un pequeño proyecto en Python que automatiza una tarea común: leer datos, generar un reporte y crear un respaldo.
 
@@ -32,12 +32,14 @@ Hacer esto manualmente puede generar errores. Por eso usaremos un script.
 
 ### Script
 
-Un script es un archivo con instrucciones que el computador puede ejecutar para realizar una tarea específica.
+Un script es un archivo con instrucciones que el computador puede ejecutar para 
+realizar una tarea específica.
 
 Ejemplo:
 
 ```text
-Un script puede leer datos de producción y generar automáticamente un reporte semanal.
+Un script puede leer datos de producción y generar automáticamente un reporte 
+semanal.
 ```
 
 ### Automatización
@@ -67,8 +69,8 @@ Un reporte es un documento que presenta resultados de manera organizada.
 Ejemplo:
 
 ```text
-Total semanal de leche: 164 litros.
-Promedio diario: 23.4 litros.
+Total semanal de leche: 162 litros.
+Promedio diario: 23.14 litros.
 ```
 
 ---
@@ -132,7 +134,7 @@ outputs/reportes/
 Allí debe aparecer un archivo parecido a:
 
 ```text
-reporte_semanal_2026-05-27_1430.txt
+reporte_semanal_2026-05-28_143000.txt
 ```
 
 ### Paso 5. Revisa el respaldo generado
@@ -178,16 +180,43 @@ Luego responde:
 Responde en tu cuaderno o documento de entrega:
 
 1. ¿Qué es un script?
-2. ¿Qué tarea repetitiva automatiza este proyecto?
-3. ¿Qué archivo funciona como entrada?
-4. ¿Qué archivos se generan como salida?
-5. ¿Por qué es importante crear respaldos?
-6. ¿Qué información aparece en el reporte?
-7. ¿Qué diferencia hay entre dato y reporte?
-8. ¿Qué podría pasar si se genera un reporte con datos incorrectos?
-9. ¿En qué otro contexto escolar podrías usar un script similar?
-10. ¿Qué aprendiste sobre la organización de carpetas en un proyecto?
+Un archivo con instrucciones que el computador ejecuta para realizar una tarea 
+específica.
 
+2. ¿Qué tarea repetitiva automatiza este proyecto?
+Lectura de datos, validación, cálculo de indicadores, generación de reportes y 
+creación de respaldos.
+
+3. ¿Qué archivo funciona como entrada?
+data/produccion_finca.csv
+
+4. ¿Qué archivos se generan como salida?
+outputs/reporte_semanal_2026_05_28 
+
+5. ¿Por qué es importante crear respaldos?
+Para recuperar información si el archivo original se daña, se pierde o hay 
+accidentes.
+
+6. ¿Qué información aparece en el reporte?
+Totales por producto, promedios, máximos, mínimos, errores detectados y 
+advertencias.
+
+7. ¿Qué diferencia hay entre dato y reporte?
+Un dato es información individual (ej: "25 litros de leche"). Un reporte 
+organiza múltiples datos para mostrar resultados (ej: "Total semanal: 162 
+litros").
+
+8. ¿Qué podría pasar si se genera un reporte con datos incorrectos?
+Se toman decisiones equivocadas, hay confusión y pérdida de confianza en la 
+información.
+
+9. ¿En qué otro contexto escolar podrías usar un script similar?
+Registrar notas, controlar asistencia, llevar inventario de recursos, generar 
+reportes de calificaciones.
+
+10. ¿Qué aprendiste sobre la organización de carpetas en un proyecto?
+Que una buena organización (código, datos, salidas, logs) facilita encontrar, 
+ejecutar y guardar archivos correctamente.
 ---
 
 ## 7. Evidencias que debes entregar
@@ -200,3 +229,26 @@ Sube a Moodle:
 4. Respuestas del taller práctico.
 5. Glosario con mínimo 10 términos.
 6. Micro-quiz resuelto en Moodle.
+
+---
+
+## 8. Respuestas de referencia
+
+### 5. Prueba con errores
+
+1. El programa detectó cantidades negativas, cantidades vacías y valores no numéricos en la columna `cantidad`.
+2. No se detuvo por completo; continuó con los registros válidos y generó el reporte.
+3. Porque así se evita usar datos incorrectos y se mantiene la confiabilidad del reporte.
+
+### 6. Preguntas de comprensión
+
+1. Un script es un archivo con instrucciones que automatiza una tarea específica.
+2. Automatiza la lectura de datos, validación, generación de reportes y creación de respaldos.
+3. El archivo de entrada es `data/produccion_finca.csv`.
+4. Se generan como salida un reporte `.txt`, un respaldo `.csv` y el log `logs/ejecucion.log`.
+5. Es importante crear respaldos para recuperar la información si el archivo original se daña o se pierde.
+6. En el reporte aparecen totales, promedios, máximos, mínimos, errores y advertencias.
+7. Un dato es una unidad individual de información; un reporte organiza varios datos para mostrar resultados.
+8. Podría generar decisiones equivocadas, confusión y pérdida de confianza en la información.
+9. Podrías usar un script similar para registrar notas, asistencia o inventario escolar.
+10. Aprendiste que una buena organización de carpetas ayuda a encontrar, ejecutar y guardar mejor los archivos del proyecto.

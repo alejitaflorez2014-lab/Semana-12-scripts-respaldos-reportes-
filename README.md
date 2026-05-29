@@ -1,6 +1,6 @@
 # Semana 12 - Scripts para tareas repetitivas, respaldos y reportes
 
-Proyecto didáctico para abrir en **Visual Studio Code** y trabajar la primera actividad de la Semana 12: **lectura guiada + micro-quiz + glosario técnico**.
+Proyecto didáctico para abrir en **Visual Studio Code** y trabajar la actividad de la Semana 12: lectura guiada, micro-quiz y glosario técnico.
 
 Este material está diseñado para que el estudiante comprenda, paso a paso, cómo un script puede automatizar tareas repetitivas, generar reportes y crear respaldos de información en un caso contextualizado de finca rural.
 
@@ -44,55 +44,36 @@ Registra la ejecución en una bitácora/log
 
 ```text
 semana12_scripts_respaldos_reportes/
-│
-├── README.md
-├── GUIA_DOCENTE.md
-├── GUIA_ESTUDIANTE.md
-├── TALLER_PRACTICO.md
-├── CUESTIONARIO_Y_RESPUESTAS.md
-├── GLOSARIO_TECNICO.md
-├── RUBRICA_EVALUACION.md
-├── requirements.txt
-│
-├── data/
-│   ├── produccion_finca.csv
-│   └── produccion_finca_con_errores.csv
-│
-├── src/
-│   ├── main.py
-│   ├── config.py
-│   ├── validador.py
-│   ├── reportes.py
-│   └── respaldos.py
-│
-├── ejercicios_estudiante/
+├── README.md                     <- Este archivo
+├── GUIA_ESTUDIANTE.md            <- Guía para el estudiante
+├── TALLER_PRACTICO.md            <- Actividades prácticas
+├── GLOSARIO_TECNICO.md           <- Términos importantes
+├── requirements.txt              <- Dependencias (pytest)
+├── data/                         <- ENTRADA: Datos de producción
+│   ├── produccion_finca.csv      <- Datos válidos para pruebas
+│   └── produccion_finca_con_errores.csv <- Datos con errores intencionales
+├── src/                          <- CÓDIGO: Módulos del proyecto
+│   ├── main.py                   <- Script principal
+│   ├── config.py                 <- Configuración (rutas, columnas)
+│   ├── validador.py              <- Lectura y validación CSV
+│   ├── reportes.py               <- Generación de reportes
+│   └── respaldos.py              <- Creación de respaldos
+├── ejercicios_estudiante/        <- EJERCICIOS: Para completar
 │   ├── ejercicio_01_completar_respaldo.py
 │   ├── ejercicio_02_validar_datos.py
 │   └── ejercicio_03_crear_reporte.py
-│
-├── material_docente/
-│   └── soluciones_ejercicios.py
-│
-├── moodle/
-│   ├── banco_preguntas_semana12.xml
-│   └── glosario_base_semana12.csv
-│
-├── tests/
-│   └── test_reportes.py
-│
-├── outputs/
-│   ├── reportes/
-│   │   └── .gitkeep
-│   └── respaldos/
-│       └── .gitkeep
-│
-├── logs/
-│   └── .gitkeep
-│
-└── .vscode/
-    ├── settings.json
-    └── launch.json
+├── outputs/                      <- SALIDA: Archivos generados
+│   ├── reportes/                 <- Reportes en TXT
+│   └── respaldos/                <- Copias de seguridad en CSV
+└── logs/                         <- Registro de ejecuciones
+    └── ejecucion.log
 ```
+
+Notas:
+
+- `outputs/reportes/` y `outputs/respaldos/` se usan para guardar los archivos generados por el programa.
+- `logs/ejecucion.log` registra cada ejecución del script.
+- En esta versión del proyecto no se incluyen `GUIA_DOCENTE.md`, `CUESTIONARIO_Y_RESPUESTAS.md`, `RUBRICA_EVALUACION.md`, `material_docente/` ni `moodle/`.
 
 ---
 
@@ -114,6 +95,12 @@ En algunos equipos puede ser:
 
 ```bash
 python3 --version
+```
+
+Si estás en Windows y `python` no responde, también puedes usar:
+
+```powershell
+py --version
 ```
 
 ---
@@ -161,4 +148,4 @@ La clase puede desarrollarse en tres momentos:
 2. **Demostración técnica:** ejecutar el proyecto, revisar carpetas y analizar salidas.
 3. **Práctica guiada:** resolver el taller, completar ejercicios y responder el cuestionario.
 
-El archivo `moodle/banco_preguntas_semana12.xml` puede importarse en Moodle como banco de preguntas.
+El archivo `moodle/banco_preguntas_semana12.xml` no está incluido en esta versión del repositorio, así que si se desea usar en Moodle habrá que crearlo aparte.
